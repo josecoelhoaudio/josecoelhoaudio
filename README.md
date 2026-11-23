@@ -32,6 +32,13 @@ Having access to world-class facilities and professional audio equipment made it
 
 <h2 align="left">Professional Experience</h2>
 
+### AUDITIV - Sound Technician (11/2026 - Present)
+
+11/26 Radio Macau (Centro Cultural Olga Cadaval) - Técnico de Palco
+
+11/26 Hora da Sorte (RTP) - Técnico de Palco
+
+
 ### SPORT TV - Sound Technician (05/2024 - 10/2025)
 
 For a year and a half, I worked full-time as part of the sound team at SPORT TV, building operational experience within a high-pressure broadcast environment. I gained hands-on practice operating live audio for TV broadcasts on Sport TV+ and premium channels, alongside mixing and monitoring commentators and ambient sound across the network's 7 pay-TV channels. My role also included podcast post-production and creating sound design for promos and commercial content.
