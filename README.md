@@ -34,9 +34,9 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
-11/26 Radio Macau (Centro Cultural Olga Cadaval) - Técnico de Palco
+11/2026 Radio Macau (Centro Cultural Olga Cadaval) - Técnico de Palco
 
-11/26 Hora da Sorte (RTP) - Técnico de Palco
+11/2026 Hora da Sorte (RTP) - Técnico de Palco
 
 
 ### SPORT TV - Sound Technician (05/2024 - 10/2025)
