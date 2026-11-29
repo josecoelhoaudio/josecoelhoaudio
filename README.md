@@ -34,6 +34,12 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
+11/2026 Luísa Sobral (Tivoli) - Técnico de Palco
+
+11/2026 Jantar Natal RTP (LxFactory) - Assiste de Áudio 
+
+11/2026 Nena (Tivoli) - Técnico de Palco
+
 11/2026 Radio Macau (Centro Cultural Olga Cadaval) - Técnico de Palco
 
 11/2026 Hora da Sorte (RTP) - Técnico de Palco
