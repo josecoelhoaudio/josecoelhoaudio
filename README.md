@@ -34,17 +34,19 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
-12/26 Lotaria TVI (BLUAY) - Técnico de Palco
+12/2026 Jane Monheit no Tivoli (Técnico de Palco)
 
-11/2026 Luísa Sobral (Tivoli) - Técnico de Palco
+12/2026 TVI Lotaria (Atuação de BLUAY) - Técnico de Palco
 
-11/2026 Jantar Natal RTP (Claudia Pascoal) - Assiste de Áudio 
+11/2026 Luísa Sobra no Tivoli - Técnico de Palco
 
-11/2026 Nena (Tivoli) - Técnico de Palco
+11/2026 RTP Jantar de Natal (Atuação de Claudia Pascoal) - Assiste de Áudio 
 
-11/2026 Radio Macau (Centro Cultural Olga Cadaval) - Técnico de Palco
+11/2026 Nena no Tivoli - Técnico de Palco
 
-11/2026 Hora da Sorte RTP - Técnico de Palco
+11/2026 Radio Macau no Centro Cultural Olga Cadaval - Técnico de Palco
+
+11/2026 RTP Hora da Sorte - Técnico de Palco
 
 
 ### SPORT TV - Sound Technician (05/2024 - 10/2025)
