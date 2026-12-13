@@ -34,7 +34,9 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
-12/2026 **RTP Circo de Natal (Coliseu dos Recreios)** - Técnico de Palco
+12/2026 **Mão Verde (Tivoli)** - Técnico de Palco
+
+12/2026 **RTP Circo de Natal (Coliseu dos Recreios)** - Assistente de Áudio
 
 12/2026 **Jane Monheit (Tivoli)** - Técnico de Palco
 
