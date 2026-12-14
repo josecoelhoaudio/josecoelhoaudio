@@ -34,19 +34,19 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
-12/2026 **Mão Verde (Tivoli)** - Técnico de Palco
+12/2026 **Mão Verde (Teatro Tivoli BBVA)** - Técnico de Palco
 
 12/2026 **RTP Circo de Natal (Coliseu dos Recreios)** - Assistente de Áudio
 
-12/2026 **Jane Monheit (Tivoli)** - Técnico de Palco
+12/2026 **Jane Monheit (Teatro Tivoli BBVA)** - Técnico de Palco
 
 12/2026 **TVI Lotaria (Atuação de BLUAY)** - Técnico de Palco
 
-11/2026 **Luísa Sobra (Tivoli)** - Técnico de Palco
+11/2026 **Luísa Sobra (Teatro Tivoli BBVA)** - Técnico de Palco
 
 11/2026 **RTP Jantar de Natal (Atuação de Claudia Pascoal)** - Assiste de Áudio 
 
-11/2026 **Nena (Tivoli)** - Técnico de Palco
+11/2026 **Nena (Teatro Tivoli BBVA)** - Técnico de Palco
 
 11/2026 **Radio Macau (Centro Cultural Olga Cadaval)** - Técnico de Palco
 
