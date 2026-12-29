@@ -34,10 +34,9 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
-12/2026 **TVI Lotaria (Atuação de Buba Espinho** - Técnico de Palco
+12/2026 **TVI Lotaria (Atuação de Buba Espinho)** - Técnico de Palco
 
-12/2026 **TVI Lotaria (Atuação de Anjos)**
-- Técnico de Palco
+12/2026 **TVI Lotaria (Atuação de Anjos)** - Técnico de Palco
   
 12/2026 **Panda e os Caricas (Sangres Campo Pequeno)** - Assistente de Áudio
 
