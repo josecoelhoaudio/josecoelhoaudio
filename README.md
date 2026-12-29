@@ -34,11 +34,16 @@ Having access to world-class facilities and professional audio equipment made it
 
 ### AUDITIV - Sound Technician (11/2026 - Present)
 
-12/2026 **Panda e os Caricas (Sangres Campo Pequeno)** - Técnico de Palco
+12/2026 **TVI Lotaria (Atuação de Buba Espinho** - Técnico de Palco
+
+12/2026 **TVI Lotaria (Atuação de Anjos)**
+- Técnico de Palco
+  
+12/2026 **Panda e os Caricas (Sangres Campo Pequeno)** - Assistente de Áudio
 
 12/2026 **Mão Verde (Teatro Tivoli BBVA)** - Técnico de Palco
 
-12/2026 **RTP Circo de Natal (Coliseu dos Recreios)** - Assistente de Áudio
+12/2026 **RTP Circo de Natal (Coliseu dos Recreios)** - Técnico de Palco
 
 12/2026 **Jane Monheit (Teatro Tivoli BBVA)** - Técnico de Palco
 
